@@ -50,12 +50,11 @@
     "untitled-live-mv-0781-0800",
     "untitled-live-mv-0801-0820",
     "untitled-live-mv-0821-0840",
-    "untitled-live-mv-0841-0860",
     "untitled-live-voice-cutin",
     "untitled-live-etc"
   ],
   "keyType": "bundle-name",
   "urlTemplate": "https://untitled-world.github.io/untitled-live/{path}",
   "deliveryBaseUrl": "https://untitled-world.github.io/untitled-live/",
-  "status": "planned"
+  "status": "ready"
 }
