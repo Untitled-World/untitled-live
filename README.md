@@ -50,6 +50,5 @@
 | mv-0781-0800 | [untitled-live-mv-0781-0800](https://github.com/Untitled-World/untitled-live-mv-0781-0800) | https://untitled-world.github.io/untitled-live-mv-0781-0800/ |
 | mv-0801-0820 | [untitled-live-mv-0801-0820](https://github.com/Untitled-World/untitled-live-mv-0801-0820) | https://untitled-world.github.io/untitled-live-mv-0801-0820/ |
 | mv-0821-0840 | [untitled-live-mv-0821-0840](https://github.com/Untitled-World/untitled-live-mv-0821-0840) | https://untitled-world.github.io/untitled-live-mv-0821-0840/ |
-| mv-0841-0860 | [untitled-live-mv-0841-0860](https://github.com/Untitled-World/untitled-live-mv-0841-0860) | https://untitled-world.github.io/untitled-live-mv-0841-0860/ |
 | voice-cutin | [untitled-live-voice-cutin](https://github.com/Untitled-World/untitled-live-voice-cutin) | https://untitled-world.github.io/untitled-live-voice-cutin/ |
 | etc | [untitled-live-etc](https://github.com/Untitled-World/untitled-live-etc) | https://untitled-world.github.io/untitled-live-etc/ |
